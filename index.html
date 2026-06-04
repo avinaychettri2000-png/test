@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Army Personnel Profile</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#f4f6f9;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        min-height:100vh;
+    }
+
+    .card{
+        width:350px;
+        background:white;
+        border-radius:15px;
+        overflow:hidden;
+        box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .header{
+        background:#2c3e50;
+        color:white;
+        text-align:center;
+        padding:20px;
+    }
+
+    .profile-img{
+        width:120px;
+        height:120px;
+        border-radius:50%;
+        border:4px solid white;
+        object-fit:cover;
+        margin-top:-60px;
+        background:white;
+    }
+
+    .content{
+        padding:20px;
+    }
+
+    .info{
+        margin:10px 0;
+        padding:10px;
+        background:#f8f9fa;
+        border-radius:8px;
+    }
+
+    .label{
+        font-weight:bold;
+        color:#34495e;
+    }
+
+    button{
+        width:100%;
+        padding:12px;
+        border:none;
+        background:#27ae60;
+        color:white;
+        font-size:16px;
+        cursor:pointer;
+        border-radius:8px;
+        margin-top:15px;
+    }
+
+    button:hover{
+        background:#219150;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="header">
+        <h2>Army Personnel</h2>
+    </div>
+
+    <div style="text-align:center;">
+        <img id="photo"
+             class="profile-img"
+             src="https://via.placeholder.com/120"
+             alt="Soldier">
+    </div>
+
+    <div class="content">
+        <div class="info">
+            <span class="label">Name:</span>
+            <span id="name">Captain John Smith</span>
+        </div>
+
+        <div class="info">
+            <span class="label">Rank:</span>
+            <span id="rank">Captain</span>
+        </div>
+
+        <div class="info">
+            <span class="label">Service No:</span>
+            <span id="service">ARMY-10234</span>
+        </div>
+
+        <div class="info">
+            <span class="label">Unit:</span>
+            <span id="unit">Infantry Battalion</span>
+        </div>
+
+        <div class="info">
+            <span class="label">Location:</span>
+            <span id="location">Northern Command</span>
+        </div>
+
+        <button onclick="showDetails()">
+            Show Status
+        </button>
+    </div>
+</div>
+
+<script>
+function showDetails() {
+    alert(
+        "Personnel Status: Active Duty\n" +
+        "Deployment: Available\n" +
+        "Years of Service: 12"
+    );
+}
+</script>
+
+</body>
+</html>
